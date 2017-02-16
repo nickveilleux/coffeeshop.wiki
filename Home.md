@@ -28,6 +28,21 @@ https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/update_shop.s
 Delete
 https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/delete_shop.sh
 
+#JSON Objects
+
+Data
+https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/al.json
+https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/bob.json
+https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/carl.json
+https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/doug.json
+https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/fred.json
+
+Delete
+https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/fred_delete.json
+
+Update
+https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/fred_update.json
+
 #Pivotal Tracker
 [Pivotal](https://www.pivotaltracker.com/n/projects/1974159)
 #Showcase
