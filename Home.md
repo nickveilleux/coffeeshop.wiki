@@ -12,18 +12,21 @@ Nick Veilleux
 #Coffeeshop
 [Heroku deployment](https://sheltered-earth-81944.herokuapp.com)
 
-#Available endpoints
-Create
+#Available Endpoints
 https://sheltered-earth-81944.herokuapp.com/tcss360/shops
+
+#Test Scripts
+Create
+https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/create_shop.sh
 
 Read
-https://sheltered-earth-81944.herokuapp.com/tcss360/shops
+https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/get_shop.sh
 
 Update
-https://sheltered-earth-81944.herokuapp.com/tcss360/shops
+https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/update_shop.sh
 
 Delete
-https://sheltered-earth-81944.herokuapp.com/tcss360/shops
+https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/delete_shop.sh
 
 #Pivotal Tracker
 [Pivotal](https://www.pivotaltracker.com/n/projects/1974159)
