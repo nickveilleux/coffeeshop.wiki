@@ -14,8 +14,10 @@ Nick Veilleux
 
 #Available endpoints
 Create
+https://sheltered-earth-81944.herokuapp.com/tcss360/shops
 
 Read
+https://sheltered-earth-81944.herokuapp.com/tcss360/shops
 
 Update
 
