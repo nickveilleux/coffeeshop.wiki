@@ -51,7 +51,7 @@ https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/fred_update.j
 [Pivotal](https://www.pivotaltracker.com/n/projects/1974159)
 
 #Minutes
-
+https://drive.google.com/drive/folders/0B3GjmoNv7kPvMVhJd0FvYVRzZEE?usp=sharing
 
 #Showcase
 Still deciding
