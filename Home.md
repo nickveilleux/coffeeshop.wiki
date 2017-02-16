@@ -20,8 +20,11 @@ Read
 https://sheltered-earth-81944.herokuapp.com/tcss360/shops
 
 Update
+https://sheltered-earth-81944.herokuapp.com/tcss360/shops
 
 Delete
+https://sheltered-earth-81944.herokuapp.com/tcss360/shops
+
 #Pivotal Tracker
 [Pivotal](https://www.pivotaltracker.com/n/projects/1974159)
 #Showcase
