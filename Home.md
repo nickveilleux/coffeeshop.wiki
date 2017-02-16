@@ -49,6 +49,10 @@ https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/fred_update.j
 
 #Pivotal Tracker
 [Pivotal](https://www.pivotaltracker.com/n/projects/1974159)
+
+#Minutes
+
+
 #Showcase
 Still deciding
 
