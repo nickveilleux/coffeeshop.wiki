@@ -32,9 +32,13 @@ https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/delete_shop.s
 
 Data
 https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/al.json
+
 https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/bob.json
+
 https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/carl.json
+
 https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/doug.json
+
 https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/fred.json
 
 Delete
