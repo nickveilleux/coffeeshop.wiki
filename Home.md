@@ -54,5 +54,5 @@ https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/fred_update.j
 https://drive.google.com/drive/folders/0B3GjmoNv7kPvMVhJd0FvYVRzZEE?usp=sharing
 
 #Showcase
-Still deciding
+Pictures of/for the coffeeshops
 
