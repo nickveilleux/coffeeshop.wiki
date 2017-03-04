@@ -14,6 +14,7 @@ Nick Veilleux
 
 #Available Endpoints
 https://sheltered-earth-81944.herokuapp.com/tcss360/shops
+https://sheltered-earth-81944.herokuapp.com/tcss360/reviews
 
 #Test Scripts
 Create
