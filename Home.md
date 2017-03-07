@@ -19,30 +19,33 @@ https://sheltered-earth-81944.herokuapp.com/tcss360/reviews
 
 #Test Scripts
 Create
+
 https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/create_shop.sh
 
 https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/create_review.sh
 
 Read
+
 https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/get_shop.sh
 
 https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/get_review.sh
 
 Update
+
 https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/update_shop.sh
 
 https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/update_review.sh
 
 Delete
+
 https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/delete_shop.sh
 
 https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/delete_review.sh
 
 #JSON Objects
 
-Data
-
 Shops
+
 https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/al.json
 
 https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/bob.json
@@ -54,6 +57,7 @@ https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/doug.json
 https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/fred.json
 
 Reviews
+
 https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/good_review.json
 
 https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/great_review.json
@@ -66,11 +70,13 @@ https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/new_review.js
 
 
 Delete
+
 https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/fred_delete.json
 
 https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/review_delete.json
 
 Update
+
 https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/fred_update.json
 
 https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/update_review.json
