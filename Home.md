@@ -1,7 +1,9 @@
 Welcome to the coffeeshop wiki!
 We are a team dedicated to developing a high quality web application based on Java/PostgreSQL.
 We are Dan, Nick, Ryan, and Sean.
+
 #Group members
+
 Sopheaktr L Danh
 
 Sean Hill
@@ -9,13 +11,14 @@ Sean Hill
 Ryan Ray Roe
 
 Nick Veilleux
+
 #Coffeeshop
 [Heroku deployment](https://sheltered-earth-81944.herokuapp.com)
 
 #Available Endpoints
-https://sheltered-earth-81944.herokuapp.com/tcss360/shops
+https://sheltered-earth-81944.herokuapp.com/index.html
 
-https://sheltered-earth-81944.herokuapp.com/tcss360/reviews
+https://sheltered-earth-81944.herokuapp.com/reviews.html
 
 #Test Scripts
 Create
