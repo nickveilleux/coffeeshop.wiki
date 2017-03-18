@@ -13,12 +13,16 @@ Ryan Ray Roe
 Nick Veilleux
 
 #Coffeeshop
-[Heroku deployment](https://sheltered-earth-81944.herokuapp.com)
+
+[Heroku Main](https://sheltered-earth-81944.herokuapp.com)
+
+[Heroku Reviews](https://sheltered-earth-81944.herokuapp.com/reviews.html)
 
 #Available Endpoints
-https://sheltered-earth-81944.herokuapp.com/index.html
 
-https://sheltered-earth-81944.herokuapp.com/reviews.html
+https://sheltered-earth-81944.herokuapp.com/tcss360/shops
+
+https://sheltered-earth-81944.herokuapp.com/tcss360/reviews
 
 #Test Scripts
 Create
@@ -85,11 +89,14 @@ https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/fred_update.j
 https://github.com/nickveilleux/coffeeshop/blob/master/src/scripts/update_review.json
 
 #Pivotal Tracker
+
 [Pivotal](https://www.pivotaltracker.com/n/projects/1974159)
 
 #Minutes
+
 https://drive.google.com/drive/folders/0B3GjmoNv7kPvMVhJd0FvYVRzZEE?usp=sharing
 
 #Showcase
+
 Pictures of/for the coffee shops
 
